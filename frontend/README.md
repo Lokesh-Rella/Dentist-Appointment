@@ -30,6 +30,7 @@ npm start
 ### Frontend
 
 ```
+cd frontend
 npm install
 npm start
 ```
@@ -44,9 +45,25 @@ npm start
 * POST `/api/appointments` → Book appointment
 
 ---
+# Project Structure
 
-## 📁 Structure
-
+dentist-appointment/
+├── backend/
+│   ├── server.js
+│   ├── models/
+│   │   ├── Dentist.js
+│   │   └── Appointment.js
+│   └── routes/
+│       ├── dentistRoutes.js
+│       └── appointmentRoutes.js
+├── src/
+│   ├── components/
+│   │   ├── DentistList.js
+│   │   ├── BookAppointment.js
+│   │   └── AdminPanel.js
+│   ├── App.js
+│   └── index.js
+└── README.md
 ```
 
 ```
